@@ -4,131 +4,125 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>株式会社旅助｜別府発の特別な旅体験をお届け</title>
-    <meta name="description" content="別府市を拠点とするイベント特化型ツアー専門の旅行会社。ハウステンボス花火大会、芸術イベント、地域密着型の特別な旅をご提案。心に残る体験をお届けします。">
-    <meta name="keywords" content="旅助,別府,旅行,ツアー,ハウステンボス,花火大会,芸術イベント,日帰りバス,大分">
-    
+    <meta name="description" content="別府を起点とした九州の魅力を発見する特別な旅体験。温泉、グルメ、自然、文化を巡る厳選されたツアーで、心に残る思い出を作りましょう。">
+    <meta name="keywords" content="別府旅行,九州ツアー,温泉,グルメツアー,自然体験,文化体験,旅助">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏔️</text></svg>">
+    <link rel="manifest" href="manifest.json">
     <style>
-        :root {
-            --primary-orange: #ff6b35;
-            --primary-blue: #1e90ff;
-            --accent-coral: #ff8a80;
-            --neutral-dark: #2c3e50;
-            --neutral-light: #7f8c8d;
-            --bg-light: #f8f9fa;
-            --bg-white: #ffffff;
-            --shadow-soft: 0 8px 32px rgba(0,0,0,0.1);
-            --shadow-medium: 0 16px 48px rgba(0,0,0,0.15);
-            --border-radius: 16px;
-            --transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-            --blob-gradient: linear-gradient(135deg, rgba(255, 107, 53, 0.1), rgba(30, 144, 255, 0.1));
-        }
-
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
         }
 
+        :root {
+            --black: #1a1a1a;
+            --white: #ffffff;
+            --gray-100: #f5f5f5;
+            --gray-200: #e5e5e5;
+            --gray-300: #d4d4d4;
+            --gray-600: #525252;
+            --gray-800: #262626;
+            --accent-red: #ef4444;
+            --accent-blue: #3b82f6;
+            --accent-green: #10b981;
+            --shadow-light: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+            --shadow-medium: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            --shadow-large: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+
         body {
-            font-family: 'Hiragino Kaku Gothic ProN', 'ヒラギノ角ゴ ProN W3', 'Yu Gothic', 'YuGothic', 'Meiryo', sans-serif;
-            line-height: 1.7;
-            color: var(--neutral-dark);
-            background: var(--bg-white);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--black);
+            background-color: var(--white);
             overflow-x: hidden;
         }
 
+        /* Typography */
+        h1 {
+            font-size: clamp(2.5rem, 8vw, 6rem);
+            font-weight: 900;
+            line-height: 0.9;
+            letter-spacing: -0.02em;
+        }
+
+        h2 {
+            font-size: clamp(2rem, 6vw, 4rem);
+            font-weight: 800;
+            line-height: 1;
+            letter-spacing: -0.01em;
+        }
+
+        h3 {
+            font-size: clamp(1.5rem, 4vw, 2.5rem);
+            font-weight: 700;
+            line-height: 1.2;
+        }
+
+        .subtitle {
+            font-size: clamp(1.125rem, 2.5vw, 1.5rem);
+            font-weight: 400;
+            color: var(--gray-600);
+            line-height: 1.5;
+        }
+
+        /* Layout Utilities */
         .container {
-            max-width: 1200px;
+            max-width: 1400px;
             margin: 0 auto;
-            padding: 0 20px;
+            padding: 0 2rem;
         }
 
-        /* Blob Background Animations */
-        .bg-blob {
-            position: absolute;
-            border-radius: 50%;
-            filter: blur(40px);
-            opacity: 0.6;
-            animation: float 20s infinite ease-in-out;
-            pointer-events: none;
+        .section {
+            padding: clamp(3rem, 8vw, 8rem) 0;
         }
 
-        .bg-blob-1 {
-            width: 300px;
-            height: 300px;
-            background: var(--blob-gradient);
-            top: -100px;
-            right: -100px;
-            animation-delay: 0s;
+        .grid-2 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+            gap: 4rem;
+            align-items: center;
         }
 
-        .bg-blob-2 {
-            width: 200px;
-            height: 200px;
-            background: linear-gradient(135deg, rgba(30, 144, 255, 0.2), rgba(255, 138, 128, 0.2));
-            bottom: -100px;
-            left: -50px;
-            animation-delay: 7s;
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 3rem;
         }
 
-        .bg-blob-3 {
-            width: 250px;
-            height: 250px;
-            background: linear-gradient(135deg, rgba(255, 138, 128, 0.15), rgba(255, 107, 53, 0.15));
-            top: 50%;
-            right: -125px;
-            animation-delay: 14s;
+        .flex-center {
+            display: flex;
+            justify-content: center;
+            align-items: center;
         }
 
-        @keyframes float {
-            0%, 100% { transform: translateY(0px) rotate(0deg); }
-            33% { transform: translateY(-30px) rotate(120deg); }
-            66% { transform: translateY(20px) rotate(240deg); }
-        }
-
-        /* Header */
-        header {
-            background: rgba(255, 255, 255, 0.95);
-            backdrop-filter: blur(20px);
-            box-shadow: var(--shadow-soft);
-            position: sticky;
+        /* Header Navigation */
+        .header {
+            position: fixed;
             top: 0;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--gray-200);
             z-index: 1000;
-            transition: var(--transition);
+            transition: all 0.3s ease;
         }
 
         .nav-container {
             display: flex;
             justify-content: space-between;
             align-items: center;
-            padding: 1rem 2rem;
+            padding: 1.5rem 2rem;
+            max-width: 1400px;
+            margin: 0 auto;
         }
 
         .logo {
-            display: flex;
-            align-items: center;
+            font-size: 1.5rem;
+            font-weight: 900;
+            color: var(--black);
             text-decoration: none;
-            color: var(--neutral-dark);
-        }
-
-        .logo-icon {
-            width: 50px;
-            height: 50px;
-            background: linear-gradient(135deg, var(--primary-orange), var(--accent-coral));
-            border-radius: var(--border-radius);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: white;
-            font-weight: 800;
-            font-size: 1.4rem;
-            margin-right: 12px;
-            box-shadow: var(--shadow-soft);
-        }
-
-        .logo-text {
-            font-size: 1.6rem;
-            font-weight: 700;
         }
 
         .nav-menu {
@@ -137,213 +131,236 @@
             gap: 2rem;
         }
 
-        .nav-menu a {
+        .nav-link {
             text-decoration: none;
-            color: var(--neutral-dark);
+            color: var(--black);
             font-weight: 500;
-            padding: 0.8rem 1.5rem;
-            border-radius: 25px;
-            transition: var(--transition);
+            font-size: 0.95rem;
+            transition: color 0.3s ease;
             position: relative;
         }
 
-        .nav-menu a:hover {
-            background: linear-gradient(135deg, var(--primary-orange), var(--accent-coral));
-            color: white;
-            transform: translateY(-2px);
-            box-shadow: var(--shadow-soft);
+        .nav-link:hover {
+            color: var(--accent-red);
         }
 
-        .cta-header {
-            background: linear-gradient(135deg, var(--primary-blue), #0066cc);
-            color: white;
-            padding: 12px 24px;
-            border-radius: 25px;
-            text-decoration: none;
-            font-weight: 600;
-            transition: var(--transition);
-            box-shadow: var(--shadow-soft);
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -5px;
+            left: 0;
+            background-color: var(--accent-red);
+            transition: width 0.3s ease;
         }
 
-        .cta-header:hover {
-            transform: translateY(-3px);
-            box-shadow: var(--shadow-medium);
+        .nav-link:hover::after {
+            width: 100%;
         }
 
         /* Hero Section */
         .hero {
-            background: linear-gradient(135deg, rgba(30, 144, 255, 0.9), rgba(255, 107, 53, 0.9)),
-                        url('https://images.unsplash.com/photo-1469474968028-56623f02e42e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
-            background-size: cover;
-            background-position: center;
-            min-height: 85vh;
+            min-height: 100vh;
             display: flex;
             align-items: center;
             position: relative;
+            background: linear-gradient(135deg, var(--gray-100) 0%, var(--white) 100%);
             overflow: hidden;
         }
 
         .hero-content {
-            position: relative;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 6rem;
+            align-items: center;
+            width: 100%;
             z-index: 2;
-            color: white;
-            max-width: 800px;
         }
 
-        .hero-badge {
-            display: inline-block;
-            background: rgba(255, 255, 255, 0.2);
-            backdrop-filter: blur(10px);
-            padding: 12px 24px;
-            border-radius: 25px;
-            font-size: 1rem;
-            font-weight: 600;
+        .hero-text {
+            max-width: 600px;
+        }
+
+        .hero-title {
             margin-bottom: 2rem;
-            border: 1px solid rgba(255, 255, 255, 0.3);
-        }
-
-        .hero h1 {
-            font-size: 3.5rem;
-            font-weight: 800;
-            line-height: 1.1;
-            margin-bottom: 1.5rem;
-            text-shadow: 2px 4px 8px rgba(0,0,0,0.3);
         }
 
         .hero-subtitle {
-            font-size: 1.3rem;
-            line-height: 1.6;
-            margin-bottom: 2.5rem;
-            opacity: 0.95;
+            margin-bottom: 3rem;
+            font-size: 1.25rem;
+            color: var(--gray-600);
         }
 
-        .cta-buttons {
-            display: flex;
-            gap: 1rem;
-            flex-wrap: wrap;
-        }
-
-        .cta-primary {
-            background: linear-gradient(135deg, var(--primary-orange), var(--accent-coral));
-            color: white;
-            padding: 18px 36px;
-            border-radius: 30px;
-            text-decoration: none;
-            font-weight: 700;
-            font-size: 1.1rem;
-            transition: var(--transition);
-            box-shadow: var(--shadow-soft);
-        }
-
-        .cta-primary:hover {
-            transform: translateY(-3px);
-            box-shadow: var(--shadow-medium);
-        }
-
-        .cta-secondary {
-            background: rgba(255, 255, 255, 0.15);
-            backdrop-filter: blur(10px);
-            color: white;
-            padding: 18px 36px;
-            border-radius: 30px;
-            text-decoration: none;
-            font-weight: 600;
-            border: 2px solid rgba(255, 255, 255, 0.3);
-            transition: var(--transition);
-        }
-
-        .cta-secondary:hover {
-            background: rgba(255, 255, 255, 0.25);
-            transform: translateY(-2px);
-        }
-
-        /* Featured Tours Section */
-        .featured-tours {
-            padding: 100px 0;
-            background: var(--bg-light);
+        .hero-visual {
             position: relative;
+            height: 600px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* Geometric Illustration */
+        .geometric-illustration {
+            position: relative;
+            width: 500px;
+            height: 500px;
+        }
+
+        .shape {
+            position: absolute;
+            border-radius: 50%;
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .shape-1 {
+            width: 300px;
+            height: 300px;
+            background: linear-gradient(135deg, var(--accent-red), var(--accent-blue));
+            top: 50px;
+            left: 100px;
+            animation-delay: 0s;
+        }
+
+        .shape-2 {
+            width: 200px;
+            height: 200px;
+            background: linear-gradient(45deg, var(--accent-green), var(--accent-blue));
+            top: 200px;
+            right: 50px;
+            animation-delay: -2s;
+        }
+
+        .shape-3 {
+            width: 150px;
+            height: 150px;
+            background: linear-gradient(225deg, var(--accent-red), var(--accent-green));
+            bottom: 100px;
+            left: 50px;
+            animation-delay: -4s;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            33% { transform: translateY(-20px) rotate(120deg); }
+            66% { transform: translateY(10px) rotate(240deg); }
+        }
+
+        /* CTA Button */
+        .btn-primary {
+            display: inline-block;
+            background: var(--black);
+            color: var(--white);
+            padding: 1rem 2.5rem;
+            font-size: 1.1rem;
+            font-weight: 600;
+            text-decoration: none;
+            border-radius: 50px;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-large);
+        }
+
+        .btn-primary::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+            transition: left 0.5s;
+        }
+
+        .btn-primary:hover::before {
+            left: 100%;
+        }
+
+        /* Features Section */
+        .features {
+            background: var(--white);
+        }
+
+        .feature-card {
+            text-align: center;
+            padding: 3rem 2rem;
+            background: var(--gray-100);
+            border-radius: 20px;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-large);
+            background: var(--white);
+        }
+
+        .feature-icon {
+            font-size: 4rem;
+            margin-bottom: 2rem;
+            display: block;
+        }
+
+        .feature-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            color: var(--black);
+        }
+
+        .feature-description {
+            color: var(--gray-600);
+            line-height: 1.6;
+        }
+
+        /* Tours Section */
+        .tours {
+            background: var(--gray-100);
         }
 
         .section-header {
             text-align: center;
-            margin-bottom: 4rem;
-        }
-
-        .section-badge {
-            display: inline-block;
-            background: linear-gradient(135deg, var(--primary-orange), var(--accent-coral));
-            color: white;
-            padding: 8px 20px;
-            border-radius: 20px;
-            font-size: 0.9rem;
-            font-weight: 600;
-            margin-bottom: 1rem;
+            margin-bottom: 5rem;
         }
 
         .section-title {
-            font-size: 2.8rem;
-            font-weight: 800;
-            color: var(--neutral-dark);
-            margin-bottom: 1rem;
-        }
-
-        .section-subtitle {
-            font-size: 1.2rem;
-            color: var(--neutral-light);
-            max-width: 600px;
-            margin: 0 auto;
-        }
-
-        .tours-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
-            gap: 2rem;
+            margin-bottom: 1.5rem;
         }
 
         .tour-card {
-            background: var(--bg-white);
-            border-radius: var(--border-radius);
+            background: var(--white);
+            border-radius: 20px;
             overflow: hidden;
-            box-shadow: var(--shadow-soft);
-            transition: var(--transition);
+            box-shadow: var(--shadow-light);
+            transition: all 0.3s ease;
             position: relative;
         }
 
         .tour-card:hover {
-            transform: translateY(-10px);
-            box-shadow: var(--shadow-medium);
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-large);
         }
 
         .tour-image {
-            width: 100%;
-            height: 240px;
-            background-size: cover;
-            background-position: center;
+            height: 250px;
+            background: linear-gradient(45deg, var(--gray-200), var(--gray-300));
             position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
         }
 
-        .tour-status {
-            position: absolute;
-            top: 15px;
-            left: 15px;
-            background: linear-gradient(135deg, #27ae60, #2ecc71);
-            color: white;
-            padding: 6px 12px;
-            border-radius: 15px;
-            font-size: 0.8rem;
-            font-weight: 600;
-        }
-
-        .tour-badge {
-            position: absolute;
-            top: 15px;
-            right: 15px;
-            background: linear-gradient(135deg, var(--primary-orange), var(--accent-coral));
-            color: white;
-            padding: 6px 12px;
-            border-radius: 15px;
-            font-size: 0.8rem;
-            font-weight: 600;
+        .tour-image::before {
+            content: '🏔️';
+            font-size: 4rem;
+            opacity: 0.5;
         }
 
         .tour-content {
@@ -351,642 +368,498 @@
         }
 
         .tour-category {
-            color: var(--primary-blue);
-            font-size: 0.9rem;
+            display: inline-block;
+            background: var(--accent-red);
+            color: var(--white);
+            font-size: 0.875rem;
             font-weight: 600;
-            margin-bottom: 0.5rem;
+            padding: 0.5rem 1rem;
+            border-radius: 50px;
+            margin-bottom: 1rem;
         }
 
         .tour-title {
-            font-size: 1.4rem;
+            font-size: 1.25rem;
             font-weight: 700;
-            color: var(--neutral-dark);
             margin-bottom: 1rem;
-            line-height: 1.3;
+            color: var(--black);
         }
 
         .tour-description {
-            color: var(--neutral-light);
+            color: var(--gray-600);
             margin-bottom: 1.5rem;
             line-height: 1.6;
         }
 
-        .tour-highlights {
+        .tour-meta {
             display: flex;
-            flex-wrap: wrap;
-            gap: 0.5rem;
-            margin-bottom: 1.5rem;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 1.5rem;
         }
 
-        .highlight-tag {
-            background: var(--bg-light);
-            color: var(--neutral-dark);
-            padding: 4px 12px;
-            border-radius: 12px;
-            font-size: 0.85rem;
-            font-weight: 500;
+        .tour-price {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--black);
         }
 
-        .tour-cta {
-            background: linear-gradient(135deg, var(--primary-blue), #0066cc);
-            color: white;
-            padding: 12px 24px;
-            border-radius: 25px;
-            text-decoration: none;
-            font-weight: 600;
-            display: inline-block;
-            transition: var(--transition);
-        }
-
-        .tour-cta:hover {
-            transform: translateY(-2px);
-            box-shadow: var(--shadow-soft);
-        }
-
-        /* Categories Section */
-        .categories {
-            padding: 80px 0;
-            background: var(--bg-white);
-            position: relative;
-        }
-
-        .category-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 1.5rem;
-            margin-top: 3rem;
-        }
-
-        .category-card {
-            background: var(--bg-light);
-            padding: 2rem;
-            border-radius: var(--border-radius);
-            text-align: center;
-            transition: var(--transition);
-            cursor: pointer;
-            border: 3px solid transparent;
-        }
-
-        .category-card:hover {
-            background: var(--bg-white);
-            border-color: var(--primary-orange);
-            transform: translateY(-5px);
-            box-shadow: var(--shadow-soft);
-        }
-
-        .category-icon {
-            width: 60px;
-            height: 60px;
-            background: linear-gradient(135deg, var(--primary-orange), var(--accent-coral));
-            border-radius: 50%;
+        .tour-rating {
             display: flex;
             align-items: center;
-            justify-content: center;
-            margin: 0 auto 1rem;
-            font-size: 1.5rem;
-            color: white;
-        }
-
-        .category-title {
-            font-size: 1.2rem;
-            font-weight: 700;
-            color: var(--neutral-dark);
-            margin-bottom: 0.5rem;
-        }
-
-        .category-description {
-            color: var(--neutral-light);
+            gap: 0.5rem;
+            color: var(--gray-600);
             font-size: 0.9rem;
         }
 
-        /* About Section */
-        .about {
-            padding: 100px 0;
-            background: var(--bg-light);
-            position: relative;
+        /* Stats Section */
+        .stats {
+            background: var(--black);
+            color: var(--white);
         }
 
-        .about-content {
+        .stats-grid {
             display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 4rem;
-            align-items: center;
-        }
-
-        .about-text h3 {
-            font-size: 2.2rem;
-            color: var(--neutral-dark);
-            margin-bottom: 1.5rem;
-            font-weight: 700;
-        }
-
-        .about-text p {
-            color: var(--neutral-light);
-            margin-bottom: 1.5rem;
-            line-height: 1.8;
-            font-size: 1.05rem;
-        }
-
-        .about-features {
-            list-style: none;
-            margin: 2rem 0;
-        }
-
-        .about-features li {
-            padding: 1rem 0;
-            padding-left: 40px;
-            position: relative;
-            color: var(--neutral-dark);
-            font-weight: 500;
-        }
-
-        .about-features li::before {
-            content: '✓';
-            position: absolute;
-            left: 0;
-            top: 1rem;
-            width: 25px;
-            height: 25px;
-            background: linear-gradient(135deg, var(--primary-orange), var(--accent-coral));
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: white;
-            font-weight: bold;
-            font-size: 0.8rem;
-        }
-
-        .about-visual {
-            background: linear-gradient(135deg, var(--primary-blue), var(--primary-orange));
-            border-radius: var(--border-radius);
-            padding: 3rem;
-            color: white;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 3rem;
             text-align: center;
-            position: relative;
-            overflow: hidden;
         }
 
-        .about-visual::before {
-            content: '';
-            position: absolute;
-            top: -50%;
-            right: -50%;
-            width: 200%;
-            height: 200%;
-            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="50" cy="50" r="2" fill="rgba(255,255,255,0.1)"/></svg>');
-            animation: rotate 30s infinite linear;
+        .stat-number {
+            font-size: 4rem;
+            font-weight: 900;
+            color: var(--accent-red);
+            margin-bottom: 0.5rem;
+            display: block;
         }
 
-        @keyframes rotate {
-            0% { transform: rotate(0deg); }
-            100% { transform: rotate(360deg); }
+        .stat-label {
+            font-size: 1.125rem;
+            color: var(--gray-300);
         }
 
         /* Contact Section */
         .contact {
-            padding: 100px 0;
-            background: linear-gradient(135deg, var(--neutral-dark), #34495e),
-                        url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
-            background-size: cover;
-            background-position: center;
-            color: white;
-            position: relative;
+            background: var(--white);
         }
 
-        .contact::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            bottom: 0;
-            background: linear-gradient(135deg, rgba(44, 62, 80, 0.9), rgba(52, 73, 94, 0.9));
-        }
-
-        .contact .container {
-            position: relative;
-            z-index: 2;
-        }
-
-        .contact-methods {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
-            gap: 2rem;
-            margin-top: 3rem;
-        }
-
-        .contact-card {
-            background: rgba(255, 255, 255, 0.1);
-            backdrop-filter: blur(20px);
-            padding: 2.5rem;
-            border-radius: var(--border-radius);
-            border: 1px solid rgba(255, 255, 255, 0.2);
+        .contact-content {
             text-align: center;
-            transition: var(--transition);
+            max-width: 800px;
+            margin: 0 auto;
         }
 
-        .contact-card:hover {
-            background: rgba(255, 255, 255, 0.15);
-            transform: translateY(-5px);
-        }
-
-        .contact-icon {
-            width: 70px;
-            height: 70px;
-            background: linear-gradient(135deg, var(--primary-orange), var(--accent-coral));
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin: 0 auto 1.5rem;
-            font-size: 1.8rem;
-        }
-
-        /* Footer */
-        footer {
-            background: #1a252f;
-            color: white;
-            padding: 4rem 0 2rem;
-        }
-
-        .footer-content {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 2rem;
+        .contact-title {
             margin-bottom: 2rem;
         }
 
-        .footer-section h3 {
-            margin-bottom: 1rem;
-            font-size: 1.2rem;
-            font-weight: 600;
-            color: var(--primary-orange);
+        .contact-description {
+            font-size: 1.25rem;
+            color: var(--gray-600);
+            margin-bottom: 3rem;
         }
 
-        .footer-bottom {
-            border-top: 1px solid #34495e;
-            padding-top: 2rem;
+        .contact-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 4rem;
+        }
+
+        .contact-item {
+            background: var(--gray-100);
+            padding: 2rem;
+            border-radius: 15px;
             text-align: center;
-            color: #95a5a6;
-            font-size: 0.9rem;
+        }
+
+        .contact-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        .contact-label {
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: var(--black);
+        }
+
+        .contact-value {
+            color: var(--gray-600);
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--black);
+            color: var(--white);
+            text-align: center;
+            padding: 3rem 0;
+        }
+
+        .footer-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .footer-logo {
+            font-size: 2rem;
+            font-weight: 900;
+            margin-bottom: 2rem;
+        }
+
+        .footer-text {
+            color: var(--gray-300);
+            margin-bottom: 2rem;
+        }
+
+        .footer-copyright {
+            color: var(--gray-600);
+            font-size: 0.875rem;
         }
 
         /* Responsive Design */
         @media (max-width: 1024px) {
-            .about-content {
+            .hero-content {
+                grid-template-columns: 1fr;
+                gap: 4rem;
+                text-align: center;
+            }
+
+            .grid-2 {
                 grid-template-columns: 1fr;
                 gap: 3rem;
+            }
+
+            .nav-menu {
+                display: none;
             }
         }
 
         @media (max-width: 768px) {
-            .nav-menu {
-                display: none;
+            .container {
+                padding: 0 1rem;
             }
 
-            .hero h1 {
-                font-size: 2.5rem;
-            }
-
-            .hero-subtitle {
-                font-size: 1.1rem;
-            }
-
-            .section-title {
-                font-size: 2.2rem;
-            }
-
-            .tours-grid {
-                grid-template-columns: 1fr;
-            }
-
-            .category-grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
-
-            .cta-buttons {
-                flex-direction: column;
+            .section {
+                padding: clamp(2rem, 6vw, 4rem) 0;
             }
 
             .nav-container {
                 padding: 1rem;
             }
-        }
 
-        @media (max-width: 480px) {
-            .category-grid {
+            .grid-3 {
                 grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .geometric-illustration {
+                width: 300px;
+                height: 300px;
+            }
+
+            .shape-1 {
+                width: 200px;
+                height: 200px;
+                top: 30px;
+                left: 50px;
+            }
+
+            .shape-2 {
+                width: 130px;
+                height: 130px;
+                top: 130px;
+                right: 30px;
+            }
+
+            .shape-3 {
+                width: 100px;
+                height: 100px;
+                bottom: 60px;
+                left: 30px;
             }
         }
 
-        /* Animation Enhancements */
-        @keyframes fadeInUp {
-            from {
-                opacity: 0;
-                transform: translateY(30px);
-            }
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-
-        .animate-on-scroll {
+        /* Scroll Animations */
+        .fade-in {
             opacity: 0;
-            animation: fadeInUp 0.8s ease-out forwards;
+            transform: translateY(30px);
+            transition: all 0.8s ease;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .slide-in-left {
+            opacity: 0;
+            transform: translateX(-50px);
+            transition: all 0.8s ease;
+        }
+
+        .slide-in-left.visible {
+            opacity: 1;
+            transform: translateX(0);
+        }
+
+        .slide-in-right {
+            opacity: 0;
+            transform: translateX(50px);
+            transition: all 0.8s ease;
+        }
+
+        .slide-in-right.visible {
+            opacity: 1;
+            transform: translateX(0);
         }
     </style>
 </head>
 <body>
-    <!-- Header -->
-    <header>
+    <!-- Header Navigation -->
+    <header class="header">
         <div class="nav-container">
-            <a href="#" class="logo">
-                <div class="logo-icon">旅</div>
-                <div class="logo-text">株式会社 旅助</div>
-            </a>
-            
-            <nav class="nav-menu">
-                <li><a href="#tours">特別ツアー</a></li>
-                <li><a href="#categories">体験カテゴリ</a></li>
-                <li><a href="#about">私たちについて</a></li>
-                <li><a href="#contact">お問い合わせ</a></li>
+            <a href="#" class="logo">旅助</a>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link">ホーム</a></li>
+                    <li><a href="#tours" class="nav-link">ツアー</a></li>
+                    <li><a href="#about" class="nav-link">会社概要</a></li>
+                    <li><a href="#contact" class="nav-link">お問い合わせ</a></li>
+                </ul>
             </nav>
-
-            <a href="#contact" class="cta-header">相談予約</a>
         </div>
     </header>
 
     <!-- Hero Section -->
-    <section class="hero">
-        <div class="bg-blob bg-blob-1"></div>
+    <section id="home" class="hero section">
         <div class="container">
             <div class="hero-content">
-                <div class="hero-badge">🎪 特別な体験をお届け</div>
-                <h1>心躍る旅の瞬間を<br>一緒に創りませんか</h1>
-                <p class="hero-subtitle">
-                    別府を拠点に、ハウステンボス花火大会や芸術イベントなど、<br>
-                    他では体験できない特別なツアーをプロデュース。<br>
-                    あなただけの思い出に残る旅をお手伝いします。
-                </p>
-                
-                <div class="cta-buttons">
-                    <a href="#contact" class="cta-primary">今すぐ相談する</a>
-                    <a href="#tours" class="cta-secondary">ツアーを見る</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Featured Tours Section -->
-    <section id="tours" class="featured-tours">
-        <div class="bg-blob bg-blob-2"></div>
-        <div class="container">
-            <div class="section-header">
-                <div class="section-badge">🌟 人気体験</div>
-                <h2 class="section-title">特別なツアー体験</h2>
-                <p class="section-subtitle">
-                    心に残る特別な瞬間を演出する、こだわりのツアーラインナップ
-                </p>
-            </div>
-            
-            <div class="tours-grid">
-                <div class="tour-card">
-                    <div class="tour-image" style="background-image: url('https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');">
-                        <div class="tour-status">受付中!</div>
-                        <div class="tour-badge">人気No.1</div>
-                    </div>
-                    <div class="tour-content">
-                        <div class="tour-category">🎆 花火イベント</div>
-                        <h3 class="tour-title">ハウステンボス花火大会<br>特別観覧ツアー</h3>
-                        <p class="tour-description">九州最大級の花火イベントを特等席で。往復バス付きで安心・快適な旅をお約束します。</p>
-                        <div class="tour-highlights">
-                            <span class="highlight-tag">特等席確保</span>
-                            <span class="highlight-tag">往復バス</span>
-                            <span class="highlight-tag">お弁当付き</span>
-                        </div>
-                        <a href="#contact" class="tour-cta">詳細を見る</a>
-                    </div>
-                </div>
-
-                <div class="tour-card">
-                    <div class="tour-image" style="background-image: url('https://images.unsplash.com/photo-1578916171728-46686eac8d58?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');">
-                        <div class="tour-status">限定開催</div>
-                        <div class="tour-badge">芸術体験</div>
-                    </div>
-                    <div class="tour-content">
-                        <div class="tour-category">🎨 アート体験</div>
-                        <h3 class="tour-title">BEPPU PROJECT<br>現代アート巡礼</h3>
-                        <p class="tour-description">別府の現代アート展覧会と温泉文化の特別な融合体験。アーティストとの交流も。</p>
-                        <div class="tour-highlights">
-                            <span class="highlight-tag">ガイド付き</span>
-                            <span class="highlight-tag">交流会</span>
-                            <span class="highlight-tag">記念品</span>
-                        </div>
-                        <a href="#contact" class="tour-cta">詳細を見る</a>
-                    </div>
-                </div>
-
-                <div class="tour-card">
-                    <div class="tour-image" style="background-image: url('https://images.unsplash.com/photo-1441829266145-6d4bbc4c62cd?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');">
-                        <div class="tour-status">好評開催中</div>
-                        <div class="tour-badge">地域密着</div>
-                    </div>
-                    <div class="tour-content">
-                        <div class="tour-category">🗾 地域探訪</div>
-                        <h3 class="tour-title">別府・国東半島<br>秘境発見の旅</h3>
-                        <p class="tour-description">地元ガイドが案内する隠れ名所巡り。新鮮な海の幸と温泉で心も体もリフレッシュ。</p>
-                        <div class="tour-highlights">
-                            <span class="highlight-tag">地元ガイド</span>
-                            <span class="highlight-tag">海鮮ランチ</span>
-                            <span class="highlight-tag">温泉券</span>
-                        </div>
-                        <a href="#contact" class="tour-cta">詳細を見る</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Categories Section -->
-    <section id="categories" class="categories">
-        <div class="bg-blob bg-blob-3"></div>
-        <div class="container">
-            <div class="section-header">
-                <div class="section-badge">🎯 体験カテゴリ</div>
-                <h2 class="section-title">お好みの旅スタイルを選択</h2>
-                <p class="section-subtitle">
-                    あなたの興味に合わせた多彩な旅行体験をご用意
-                </p>
-            </div>
-            
-            <div class="category-grid">
-                <div class="category-card">
-                    <div class="category-icon">🎆</div>
-                    <h3 class="category-title">イベント・祭り</h3>
-                    <p class="category-description">花火大会、音楽フェス、地域の祭りなど特別なイベント体験</p>
-                </div>
-                
-                <div class="category-card">
-                    <div class="category-icon">🎨</div>
-                    <h3 class="category-title">芸術・文化</h3>
-                    <p class="category-description">美術展、アート体験、文化施設見学など知的好奇心を満たす旅</p>
-                </div>
-                
-                <div class="category-card">
-                    <div class="category-icon">🗾</div>
-                    <h3 class="category-title">地域探訪</h3>
-                    <p class="category-description">隠れた名所、地元グルメ、伝統工芸など地域密着型の体験</p>
-                </div>
-                
-                <div class="category-card">
-                    <div class="category-icon">♨️</div>
-                    <h3 class="category-title">温泉・癒し</h3>
-                    <p class="category-description">別府温泉をはじめとする九州の名湯巡りとリラクゼーション</p>
-                </div>
-                
-                <div class="category-card">
-                    <div class="category-icon">🍽️</div>
-                    <h3 class="category-title">グルメ・食文化</h3>
-                    <p class="category-description">地元の新鮮食材、郷土料理、酒蔵見学などの美食体験</p>
-                </div>
-                
-                <div class="category-card">
-                    <div class="category-icon">🎪</div>
-                    <h3 class="category-title">オーダーメイド</h3>
-                    <p class="category-description">お客様のご要望に合わせた完全カスタマイズツアー</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- About Section -->
-    <section id="about" class="about">
-        <div class="container">
-            <div class="section-header">
-                <div class="section-badge">✨ 私たちの想い</div>
-                <h2 class="section-title">旅助が大切にしていること</h2>
-            </div>
-            
-            <div class="about-content">
-                <div class="about-text">
-                    <h3>一期一会の特別な体験を</h3>
-                    <p>
-                        私たち株式会社旅助は、別府市を拠点として「心に残る特別な旅」をプロデュースしています。大手旅行会社にはできない、きめ細やかなサービスと独自の企画力で、お客様お一人おひとりにとって忘れられない体験をお届けします。
+                <div class="hero-text slide-in-left">
+                    <h1 class="hero-title">
+                        別府発<br>
+                        <span style="color: var(--accent-red);">特別な旅体験</span><br>
+                        をお届け
+                    </h1>
+                    <p class="hero-subtitle">
+                        九州の魅力を再発見する、心に残る旅の物語を一緒に作りましょう。
+                        温泉、グルメ、自然、文化を巡る厳選されたツアーで、
+                        あなただけの特別な体験をお約束します。
                     </p>
-                    <p>
-                        ハウステンボスの花火大会、地域の芸術イベント、隠れた名所など、他では体験できない特別な瞬間をご提供。電話やLINEでの丁寧なコミュニケーションを通じて、あなただけの旅をカスタマイズいたします。
-                    </p>
-                    <ul class="about-features">
-                        <li>オリジナル企画による特別感あふれる体験</li>
-                        <li>少人数制でのきめ細やかなサポート</li>
-                        <li>地域とのつながりを活かした独自情報</li>
-                        <li>お客様との対話を重視したオーダーメイド</li>
-                    </ul>
+                    <a href="#tours" class="btn-primary">ツアーを見る</a>
                 </div>
-                
-                <div class="about-visual">
-                    <h3>🌟 お客様満足度</h3>
-                    <div style="font-size: 3rem; font-weight: 800; margin: 1rem 0;">98%</div>
-                    <p>「また旅助さんにお願いしたい」との声をいただいています</p>
-                    <div style="margin-top: 2rem;">
-                        <div>⭐⭐⭐⭐⭐</div>
-                        <p style="font-size: 0.9rem; margin-top: 0.5rem;">リピート率85%の信頼</p>
+                <div class="hero-visual slide-in-right">
+                    <div class="geometric-illustration">
+                        <div class="shape shape-1"></div>
+                        <div class="shape shape-2"></div>
+                        <div class="shape shape-3"></div>
                     </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features section">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2 class="section-title">なぜ旅助を選ぶのか</h2>
+                <p class="subtitle">私たちが大切にする3つの価値</p>
+            </div>
+            <div class="grid-3">
+                <div class="feature-card fade-in">
+                    <span class="feature-icon">🎯</span>
+                    <h3 class="feature-title">厳選された体験</h3>
+                    <p class="feature-description">
+                        地元を知り尽くした私たちだからこそご案内できる、
+                        本当に価値のある体験だけを厳選してお届けします。
+                    </p>
+                </div>
+                <div class="feature-card fade-in">
+                    <span class="feature-icon">👥</span>
+                    <h3 class="feature-title">パーソナライズ</h3>
+                    <p class="feature-description">
+                        お客様一人ひとりのご要望に合わせて、
+                        オーダーメイドの旅行プランをご提案いたします。
+                    </p>
+                </div>
+                <div class="feature-card fade-in">
+                    <span class="feature-icon">🌟</span>
+                    <h3 class="feature-title">最高品質</h3>
+                    <p class="feature-description">
+                        妥協のない品質管理と細やかなサービスで、
+                        お客様に最高の旅の思い出をお届けします。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tours Section -->
+    <section id="tours" class="tours section">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2 class="section-title">人気ツアー</h2>
+                <p class="subtitle">お客様に愛され続ける特別な旅</p>
+            </div>
+            <div class="grid-3">
+                <div class="tour-card fade-in">
+                    <div class="tour-image"></div>
+                    <div class="tour-content">
+                        <span class="tour-category">温泉</span>
+                        <h3 class="tour-title">別府八湯めぐり</h3>
+                        <p class="tour-description">
+                            別府の代表的な8つの温泉地を巡る贅沢なツアー。
+                            それぞれ異なる泉質と歴史を持つ温泉で、心身ともにリフレッシュ。
+                        </p>
+                        <div class="tour-meta">
+                            <span class="tour-price">¥12,800</span>
+                            <div class="tour-rating">
+                                ⭐ 4.8 (324件)
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tour-card fade-in">
+                    <div class="tour-image"></div>
+                    <div class="tour-content">
+                        <span class="tour-category">グルメ</span>
+                        <h3 class="tour-title">九州グルメ満喫ツアー</h3>
+                        <p class="tour-description">
+                            とんこつラーメン、もつ鍋、馬刺しなど、
+                            九州各地の絶品グルメを味わい尽くす食の冒険。
+                        </p>
+                        <div class="tour-meta">
+                            <span class="tour-price">¥15,600</span>
+                            <div class="tour-rating">
+                                ⭐ 4.9 (198件)
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tour-card fade-in">
+                    <div class="tour-image"></div>
+                    <div class="tour-content">
+                        <span class="tour-category">自然</span>
+                        <h3 class="tour-title">阿蘇・久住高原ハイキング</h3>
+                        <p class="tour-description">
+                            壮大な阿蘇カルデラと美しい久住高原を歩く、
+                            自然の雄大さを肌で感じる癒しのハイキングツアー。
+                        </p>
+                        <div class="tour-meta">
+                            <span class="tour-price">¥9,800</span>
+                            <div class="tour-rating">
+                                ⭐ 4.7 (156件)
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="fade-in">
+                    <span class="stat-number">15,000+</span>
+                    <div class="stat-label">満足いただいたお客様</div>
+                </div>
+                <div class="fade-in">
+                    <span class="stat-number">98%</span>
+                    <div class="stat-label">お客様満足度</div>
+                </div>
+                <div class="fade-in">
+                    <span class="stat-number">50+</span>
+                    <div class="stat-label">厳選されたツアー</div>
+                </div>
+                <div class="fade-in">
+                    <span class="stat-number">10年</span>
+                    <div class="stat-label">の実績と信頼</div>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- Contact Section -->
-    <section id="contact" class="contact">
+    <section id="contact" class="contact section">
         <div class="container">
-            <div class="section-header">
-                <h2 class="section-title" style="color: white;">お気軽にご相談ください</h2>
-                <p class="section-subtitle" style="color: rgba(255,255,255,0.9);">
-                    特別な旅の体験について、まずはお話をお聞かせください。<br>
-                    あなたにぴったりのプランをご提案いたします。
+            <div class="contact-content">
+                <h2 class="contact-title fade-in">お気軽にお問い合わせください</h2>
+                <p class="contact-description fade-in">
+                    あなたの理想の旅について、ぜひお聞かせください。
+                    経験豊富なスタッフが、最適なプランをご提案いたします。
                 </p>
-            </div>
-            
-            <div class="contact-methods">
-                <div class="contact-card">
-                    <div class="contact-icon">📞</div>
-                    <h3>お電話でのご相談</h3>
-                    <div style="background: rgba(255,255,255,0.1); padding: 1.5rem; border-radius: 12px; margin: 1.5rem 0;">
-                        <p><strong>営業時間</strong><br>平日 10:00〜17:30</p>
-                        <p style="margin-top: 0.5rem;"><strong>定休日</strong><br>土日祝日</p>
-                    </div>
-                    <p>ツアーの詳細やご予算について、専門スタッフが丁寧にご相談に応じます。</p>
-                </div>
+                <a href="tel:0977-XX-XXXX" class="btn-primary fade-in">今すぐ相談する</a>
                 
-                <div class="contact-card">
-                    <div class="contact-icon">💬</div>
-                    <h3>LINE公式アカウント</h3>
-                    <div style="background: rgba(255,255,255,0.1); padding: 1.5rem; border-radius: 12px; margin: 1.5rem 0;">
-                        <p><strong>24時間受付</strong><br>（返信は営業時間内）</p>
-                        <p style="margin-top: 0.5rem;"><strong>画像・資料共有可能</strong><br>詳細なご相談に最適</p>
+                <div class="contact-info">
+                    <div class="contact-item fade-in">
+                        <span class="contact-icon">📞</span>
+                        <div class="contact-label">お電話</div>
+                        <div class="contact-value">0977-XX-XXXX</div>
                     </div>
-                    <p>写真や資料を共有しながら、具体的なプランニングが可能です。</p>
+                    <div class="contact-item fade-in">
+                        <span class="contact-icon">✉️</span>
+                        <div class="contact-label">メール</div>
+                        <div class="contact-value">info@tabisuke.co.jp</div>
+                    </div>
+                    <div class="contact-item fade-in">
+                        <span class="contact-icon">📍</span>
+                        <div class="contact-label">所在地</div>
+                        <div class="contact-value">大分県別府市中央町X-X-X</div>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- Footer -->
-    <footer>
+    <footer class="footer">
         <div class="container">
             <div class="footer-content">
-                <div class="footer-section">
-                    <h3>株式会社 旅助</h3>
-                    <p>〒874-0910<br>大分県別府市石垣西5丁目1-33</p>
-                    <p>営業時間：平日 10:00〜17:30<br>定休日：土日祝日</p>
+                <div class="footer-logo fade-in">株式会社旅助</div>
+                <p class="footer-text fade-in">
+                    別府を起点とした九州の魅力を発見する特別な旅体験をお届けします。
+                    心に残る思い出作りをお手伝いいたします。
+                </p>
+                <div class="footer-copyright fade-in">
+                    &copy; 2024 株式会社旅助. All rights reserved.
                 </div>
-                
-                <div class="footer-section">
-                    <h3>サービス内容</h3>
-                    <ul style="list-style: none;">
-                        <li>• イベント特化型ツアー企画</li>
-                        <li>• 日帰りバスツアー</li>
-                        <li>• オーダーメイド旅行手配</li>
-                        <li>• 地域密着型観光プラン</li>
-                    </ul>
-                </div>
-                
-                <div class="footer-section">
-                    <h3>人気ツアー</h3>
-                    <ul style="list-style: none;">
-                        <li>• ハウステンボス花火大会ツアー</li>
-                        <li>• BEPPU PROJECT芸術体験</li>
-                        <li>• 別府・国東半島探訪</li>
-                        <li>• 温泉とグルメの旅</li>
-                    </ul>
-                </div>
-                
-                <div class="footer-section">
-                    <h3>お問い合わせ</h3>
-                    <p>電話：平日 10:00〜17:30</p>
-                    <p>LINE：24時間受付</p>
-                    <p>お気軽にご相談ください</p>
-                </div>
-            </div>
-            
-            <div class="footer-bottom">
-                <p>&copy; 2025 株式会社旅助. All rights reserved.</p>
             </div>
         </div>
     </footer>
 
     <script>
-        // Smooth scrolling
+        // Scroll Animation Observer
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        // Observe all animated elements
+        document.querySelectorAll('.fade-in, .slide-in-left, .slide-in-right').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Smooth scrolling for navigation links
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
             anchor.addEventListener('click', function (e) {
                 e.preventDefault();
                 const target = document.querySelector(this.getAttribute('href'));
                 if (target) {
-                    const headerHeight = document.querySelector('header').offsetHeight + 20;
-                    const targetPosition = target.offsetTop - headerHeight;
+                    const headerHeight = document.querySelector('.header').offsetHeight;
+                    const targetPosition = target.getBoundingClientRect().top + window.pageYOffset - headerHeight;
+                    
                     window.scrollTo({
                         top: targetPosition,
                         behavior: 'smooth'
@@ -997,58 +870,31 @@
 
         // Header scroll effect
         let lastScrollTop = 0;
+        const header = document.querySelector('.header');
+
         window.addEventListener('scroll', () => {
-            const header = document.querySelector('header');
-            const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+            let scrollTop = window.pageYOffset || document.documentElement.scrollTop;
             
-            if (scrollTop > lastScrollTop && scrollTop > 150) {
-                header.style.transform = 'translateY(-100%)';
-            } else {
-                header.style.transform = 'translateY(0)';
-            }
-            
-            if (scrollTop > 50) {
+            if (scrollTop > 100) {
                 header.style.background = 'rgba(255, 255, 255, 0.98)';
-                header.style.backdropFilter = 'blur(25px)';
+                header.style.boxShadow = '0 2px 20px rgba(0, 0, 0, 0.1)';
             } else {
                 header.style.background = 'rgba(255, 255, 255, 0.95)';
-                header.style.backdropFilter = 'blur(20px)';
+                header.style.boxShadow = 'none';
             }
             
             lastScrollTop = scrollTop;
         });
 
-        // Scroll animations
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('animate-on-scroll');
-                }
-            });
-        }, { threshold: 0.1 });
-
-        document.addEventListener('DOMContentLoaded', () => {
-            const animateElements = document.querySelectorAll('.tour-card, .category-card, .about-text');
-            animateElements.forEach(el => observer.observe(el));
+        // Add loading animation
+        window.addEventListener('load', () => {
+            document.body.style.opacity = '0';
+            document.body.style.transition = 'opacity 0.5s ease';
+            
+            setTimeout(() => {
+                document.body.style.opacity = '1';
+            }, 100);
         });
-
-        // Mobile menu (placeholder)
-        const handleMobileMenu = () => {
-            if (window.innerWidth <= 768) {
-                const navMenu = document.querySelector('.nav-menu');
-                if (navMenu) {
-                    navMenu.style.display = 'none';
-                }
-            } else {
-                const navMenu = document.querySelector('.nav-menu');
-                if (navMenu) {
-                    navMenu.style.display = 'flex';
-                }
-            }
-        };
-
-        window.addEventListener('resize', handleMobileMenu);
-        handleMobileMenu();
     </script>
 </body>
 </html>
