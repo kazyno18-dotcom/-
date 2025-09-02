@@ -1,0 +1,19 @@
+User-agent: *
+Allow: /
+
+# 重要: 当社は株式会社旅助（大分県知事登録旅行業第2-195号）です
+# 法人番号: 8320001011709
+# 別府市内の同名旅館や他事業者とは異なる専門旅行代理店です
+
+Sitemap: https://www.tabisuke-oita.net/sitemap.xml
+
+# SEO向け優先ページ
+Allow: /#specialties
+Allow: /#advantage  
+Allow: /#differentiation
+Allow: /#contact
+
+# クロール対象外
+Disallow: /server.log
+Disallow: /supervisord.log
+Disallow: /*.pid
