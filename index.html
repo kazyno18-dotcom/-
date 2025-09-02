@@ -1,0 +1,1128 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>株式会社旅助 - 大分県別府市の旅行代理店 | 特別なイベントツアー専門</title>
+    <meta name="description" content="大分県知事登録旅行業第2-195号。別府市発のイベント特化型バスツアーとカスタム旅行プランをご提供。ハウステンボス、地域イベント等の特別企画多数。">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Hiragino Kaku Gothic ProN', 'ヒラギノ角ゴ ProN W3', 'メイリオ', Meiryo, sans-serif;
+            line-height: 1.7;
+            color: #333;
+            background: #fff;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        header {
+            background: rgba(255, 255, 255, 0.98);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            transition: all 0.3s ease;
+        }
+
+        .header-top {
+            background: #dc3545;
+            color: white;
+            padding: 8px 0;
+            font-size: 0.9rem;
+            text-align: center;
+            font-weight: 500;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 2rem;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            color: #2c3e50;
+        }
+
+        .logo-icon {
+            width: 45px;
+            height: 45px;
+            background: linear-gradient(135deg, #3498db, #2980b9);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            font-size: 1.4rem;
+            margin-right: 12px;
+            box-shadow: 0 4px 12px rgba(52, 152, 219, 0.3);
+        }
+
+        .logo-text {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .logo-main {
+            font-size: 1.6rem;
+            font-weight: 700;
+            color: #2c3e50;
+        }
+
+        .logo-sub {
+            font-size: 0.8rem;
+            color: #7f8c8d;
+            margin-top: -2px;
+            letter-spacing: 1px;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 2.5rem;
+        }
+
+        .nav-menu a {
+            text-decoration: none;
+            color: #2c3e50;
+            font-weight: 500;
+            padding: 0.5rem 0;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .nav-menu a:hover {
+            color: #3498db;
+        }
+
+        .nav-menu a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background: #3498db;
+            transition: width 0.3s ease;
+        }
+
+        .nav-menu a:hover::after {
+            width: 100%;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.3)),
+                        url('https://images.unsplash.com/photo-1469474968028-56623f02e42e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            height: 85vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            margin-top: 120px;
+            position: relative;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, rgba(52, 152, 219, 0.3), rgba(155, 89, 182, 0.3));
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 800px;
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+            line-height: 1.2;
+        }
+
+        .hero .subtitle {
+            font-size: 1.3rem;
+            margin-bottom: 2.5rem;
+            opacity: 0.95;
+            line-height: 1.6;
+            text-shadow: 1px 1px 4px rgba(0,0,0,0.5);
+        }
+
+        .cta-button {
+            background: linear-gradient(135deg, #e74c3c, #c0392b);
+            color: white;
+            padding: 18px 45px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            font-weight: 600;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            transition: all 0.4s ease;
+            box-shadow: 0 8px 25px rgba(231, 76, 60, 0.4);
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+        }
+
+        .cta-button:hover {
+            background: linear-gradient(135deg, #c0392b, #a93226);
+            transform: translateY(-3px);
+            box-shadow: 0 12px 35px rgba(231, 76, 60, 0.6);
+        }
+
+        /* Featured Tours Section */
+        .featured-tours {
+            padding: 100px 0;
+            background: #f8f9fa;
+        }
+
+        .section-title {
+            font-size: 2.8rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            color: #2c3e50;
+            text-align: center;
+            position: relative;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            font-size: 1.1rem;
+            color: #7f8c8d;
+            margin-bottom: 4rem;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(135deg, #3498db, #2980b9);
+            border-radius: 2px;
+        }
+
+        .tours-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+            gap: 2.5rem;
+            margin-top: 4rem;
+        }
+
+        .tour-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+            transition: all 0.4s ease;
+            position: relative;
+        }
+
+        .tour-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 50px rgba(0,0,0,0.2);
+        }
+
+        .tour-image {
+            width: 100%;
+            height: 250px;
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+
+        .tour-image::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(45deg, rgba(52, 152, 219, 0.2), rgba(155, 89, 182, 0.2));
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .tour-card:hover .tour-image::before {
+            opacity: 1;
+        }
+
+        .tour-badge {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: linear-gradient(135deg, #e74c3c, #c0392b);
+            color: white;
+            padding: 8px 16px;
+            border-radius: 25px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            box-shadow: 0 4px 15px rgba(231, 76, 60, 0.4);
+        }
+
+        .tour-content {
+            padding: 2rem;
+        }
+
+        .tour-title {
+            font-size: 1.4rem;
+            font-weight: 600;
+            color: #2c3e50;
+            margin-bottom: 1rem;
+            line-height: 1.4;
+        }
+
+        .tour-description {
+            color: #7f8c8d;
+            margin-bottom: 1.5rem;
+            line-height: 1.6;
+        }
+
+        .tour-features {
+            list-style: none;
+            padding: 0;
+        }
+
+        .tour-features li {
+            padding: 0.5rem 0;
+            color: #2c3e50;
+            position: relative;
+            padding-left: 25px;
+        }
+
+        .tour-features li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: #27ae60;
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+
+        /* About Section */
+        .about {
+            padding: 100px 0;
+            background: white;
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+            margin-top: 3rem;
+        }
+
+        .about-text {
+            padding-right: 2rem;
+        }
+
+        .about-text h3 {
+            font-size: 1.8rem;
+            color: #2c3e50;
+            margin-bottom: 1.5rem;
+            font-weight: 600;
+        }
+
+        .about-text p {
+            color: #7f8c8d;
+            margin-bottom: 1.5rem;
+            line-height: 1.8;
+            font-size: 1.05rem;
+        }
+
+        .about-features {
+            list-style: none;
+            padding: 0;
+            margin-top: 2rem;
+        }
+
+        .about-features li {
+            padding: 1rem 0;
+            color: #2c3e50;
+            position: relative;
+            padding-left: 40px;
+            border-bottom: 1px solid #ecf0f1;
+            font-weight: 500;
+        }
+
+        .about-features li:last-child {
+            border-bottom: none;
+        }
+
+        .about-features li::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 25px;
+            height: 25px;
+            background: linear-gradient(135deg, #3498db, #2980b9);
+            border-radius: 50%;
+        }
+
+        .about-features li::after {
+            content: '✓';
+            position: absolute;
+            left: 7px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: white;
+            font-weight: bold;
+            font-size: 0.9rem;
+        }
+
+        .about-image {
+            width: 100%;
+            height: 400px;
+            background: url('https://images.unsplash.com/photo-1544161515-4ab6ce6db874?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80');
+            background-size: cover;
+            background-position: center;
+            border-radius: 15px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+            position: relative;
+        }
+
+        .about-image::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, rgba(52, 152, 219, 0.1), rgba(155, 89, 182, 0.1));
+            border-radius: 15px;
+        }
+
+        /* Company Info */
+        .company-info {
+            background: #f8f9fa;
+            padding: 100px 0;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 3rem;
+            margin-top: 4rem;
+        }
+
+        .info-card {
+            background: white;
+            border-radius: 15px;
+            padding: 3rem;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .info-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: linear-gradient(135deg, #3498db, #2980b9);
+        }
+
+        .info-card h3 {
+            font-size: 1.6rem;
+            margin-bottom: 2rem;
+            color: #2c3e50;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+        }
+
+        .info-card h3::before {
+            content: '';
+            width: 35px;
+            height: 35px;
+            background: linear-gradient(135deg, #3498db, #2980b9);
+            border-radius: 50%;
+            margin-right: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .info-table {
+            width: 100%;
+        }
+
+        .info-table tr {
+            border-bottom: 1px solid #ecf0f1;
+        }
+
+        .info-table tr:last-child {
+            border-bottom: none;
+        }
+
+        .info-table td {
+            padding: 1.2rem 0;
+            vertical-align: top;
+        }
+
+        .info-label {
+            font-weight: 600;
+            color: #2c3e50;
+            width: 130px;
+            min-width: 130px;
+        }
+
+        .info-value {
+            color: #7f8c8d;
+            font-size: 1.05rem;
+        }
+
+        /* Contact Section */
+        .contact {
+            background: linear-gradient(135deg, #2c3e50, #34495e),
+                        url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            padding: 100px 0;
+            color: white;
+            position: relative;
+        }
+
+        .contact::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, rgba(44, 62, 80, 0.9), rgba(52, 73, 94, 0.9));
+        }
+
+        .contact .container {
+            position: relative;
+            z-index: 2;
+        }
+
+        .contact .section-title {
+            color: white;
+        }
+
+        .contact .section-title::after {
+            background: linear-gradient(135deg, #e74c3c, #c0392b);
+        }
+
+        .contact-intro {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .contact-intro p {
+            font-size: 1.2rem;
+            margin-bottom: 1rem;
+            opacity: 0.9;
+        }
+
+        .contact-methods {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 3rem;
+            margin-top: 3rem;
+        }
+
+        .contact-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(15px);
+            padding: 3rem;
+            border-radius: 20px;
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: all 0.4s ease;
+        }
+
+        .contact-card:hover {
+            background: rgba(255, 255, 255, 0.15);
+            transform: translateY(-10px);
+            box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+        }
+
+        .contact-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #e74c3c, #c0392b);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 2rem;
+            font-size: 2rem;
+            box-shadow: 0 8px 25px rgba(231, 76, 60, 0.4);
+        }
+
+        .contact-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+            font-weight: 600;
+        }
+
+        .contact-details {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 2rem;
+            border-radius: 15px;
+            margin: 2rem 0;
+        }
+
+        .contact-note {
+            margin-top: 4rem;
+            padding: 3rem;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(15px);
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            text-align: center;
+        }
+
+        /* Footer */
+        footer {
+            background: #1a252f;
+            color: white;
+            padding: 4rem 0 2rem;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer-section h3 {
+            margin-bottom: 1.5rem;
+            color: #fff;
+            font-size: 1.3rem;
+            font-weight: 600;
+        }
+
+        .footer-section p,
+        .footer-section li {
+            color: #95a5a6;
+            line-height: 1.7;
+            margin-bottom: 0.8rem;
+        }
+
+        .footer-section ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid #34495e;
+            padding-top: 2rem;
+            text-align: center;
+            color: #95a5a6;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1024px) {
+            .about-content {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+
+            .about-text {
+                padding-right: 0;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-menu {
+                display: none;
+            }
+
+            .hero {
+                height: 70vh;
+                background-attachment: scroll;
+            }
+
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero .subtitle {
+                font-size: 1.1rem;
+            }
+
+            .section-title {
+                font-size: 2.2rem;
+            }
+
+            .tours-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .contact {
+                background-attachment: scroll;
+            }
+
+            .contact-methods {
+                grid-template-columns: 1fr;
+            }
+
+            nav {
+                padding: 1rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .cta-button {
+                padding: 15px 30px;
+                font-size: 1rem;
+            }
+
+            .tour-card,
+            .info-card,
+            .contact-card {
+                padding: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header Top Alert -->
+    <div class="header-top">
+        <strong>重要：</strong>当社は大分県知事登録旅行業第2-195号の正規旅行代理店です。別府市内の同名旅館・他サービスとは別の事業者です。
+    </div>
+
+    <!-- Header -->
+    <header>
+        <nav>
+            <a href="#" class="logo">
+                <div class="logo-icon">旅</div>
+                <div class="logo-text">
+                    <span class="logo-main">株式会社 旅助</span>
+                    <span class="logo-sub">TABISUKE TRAVEL</span>
+                </div>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="#tours">ツアー案内</a></li>
+                <li><a href="#about">当社について</a></li>
+                <li><a href="#company">会社概要</a></li>
+                <li><a href="#contact">お問い合わせ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>心に残る特別な旅を</h1>
+            <p class="subtitle">
+                大分県知事登録旅行業第2-195号<br>
+                イベント特化型ツアー・日帰りバスツアー専門<br>
+                お客様一人ひとりに寄り添った、オーダーメイドの旅体験をご提供
+            </p>
+            <a href="#contact" class="cta-button">今すぐ相談する</a>
+        </div>
+    </section>
+
+    <!-- Featured Tours Section -->
+    <section id="tours" class="featured-tours">
+        <div class="container">
+            <h2 class="section-title">特色あるツアー実績</h2>
+            <p class="section-subtitle">
+                大手旅行会社では体験できない、特別なイベントに特化したユニークなツアーを企画・実施しています
+            </p>
+            
+            <div class="tours-grid">
+                <div class="tour-card">
+                    <div class="tour-image" style="background-image: url('https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');">
+                        <div class="tour-badge">人気No.1</div>
+                    </div>
+                    <div class="tour-content">
+                        <h3 class="tour-title">ハウステンボス花火大会バスツアー</h3>
+                        <p class="tour-description">九州最大級の花火大会に合わせた特別企画。往復バス手配から観覧席確保まで、すべてお任せください。</p>
+                        <ul class="tour-features">
+                            <li>快適な往復バス送迎</li>
+                            <li>花火大会特等席確保</li>
+                            <li>地元グルメ弁当付き</li>
+                            <li>少人数制での丁寧なサポート</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="tour-card">
+                    <div class="tour-image" style="background-image: url('https://images.unsplash.com/photo-1578916171728-46686eac8d58?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');">
+                        <div class="tour-badge">芸術体験</div>
+                    </div>
+                    <div class="tour-content">
+                        <h3 class="tour-title">BEPPU PROJECT芸術イベント</h3>
+                        <p class="tour-description">別府市で開催される現代アート展覧会に合わせた文化体験ツアー。アートと温泉の融合をお楽しみください。</p>
+                        <ul class="tour-features">
+                            <li>専門ガイドによる作品解説</li>
+                            <li>アーティストとの交流機会</li>
+                            <li>温泉とアートの特別体験</li>
+                            <li>記念品・カタログ付き</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="tour-card">
+                    <div class="tour-image" style="background-image: url('https://images.unsplash.com/photo-1441829266145-6d4bbc4c62cd?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');">
+                        <div class="tour-badge">地域探訪</div>
+                    </div>
+                    <div class="tour-content">
+                        <h3 class="tour-title">別府・国東半島日帰りツアー</h3>
+                        <p class="tour-description">別府温泉から国東半島の隠れた名所まで、地域に精通したガイドがご案内する特別コース。</p>
+                        <ul class="tour-features">
+                            <li>地元ガイドの詳しい案内</li>
+                            <li>秘境スポット訪問</li>
+                            <li>新鮮な海の幸ランチ</li>
+                            <li>温泉入浴券付き</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">旅助が選ばれる理由</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>特別な体験にこだわり続けて</h3>
+                    <p>
+                        株式会社旅助は、大分県別府市を拠点とする旅行代理店として、大手では提供できない特別なイベント型ツアーに特化しています。ハウステンボスの花火大会や地域の芸術イベントなど、一期一会の体験を大切にしたツアー企画を行っております。
+                    </p>
+                    <p>
+                        お客様一人ひとりのご要望に耳を傾け、電話やLINEでの丁寧なコミュニケーションを通じて、記憶に残る特別な旅をご提案いたします。大量生産の旅行商品ではなく、心に響く体験価値をお届けすることが私たちの使命です。
+                    </p>
+                    <ul class="about-features">
+                        <li>イベント特化型の独自企画力</li>
+                        <li>少人数制による高品質サービス</li>
+                        <li>地域密着の豊富な情報網</li>
+                        <li>お客様との密なコミュニケーション</li>
+                    </ul>
+                </div>
+                <div class="about-image"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Company Info -->
+    <section id="company" class="company-info">
+        <div class="container">
+            <h2 class="section-title">会社概要</h2>
+            <p class="section-subtitle">
+                大分県知事登録旅行業の正規許可を取得し、安心・安全な旅行サービスをご提供しております
+            </p>
+            
+            <div class="info-grid">
+                <div class="info-card">
+                    <h3>🏢 会社基本情報</h3>
+                    <table class="info-table">
+                        <tr>
+                            <td class="info-label">会社名</td>
+                            <td class="info-value">株式会社 旅助</td>
+                        </tr>
+                        <tr>
+                            <td class="info-label">所在地</td>
+                            <td class="info-value">〒874-0910<br>大分県別府市石垣西5丁目1-33</td>
+                        </tr>
+                        <tr>
+                            <td class="info-label">法人番号</td>
+                            <td class="info-value">8320001011709</td>
+                        </tr>
+                        <tr>
+                            <td class="info-label">営業時間</td>
+                            <td class="info-value">平日 10:00〜17:30<br>土日祝日：定休日</td>
+                        </tr>
+                    </table>
+                </div>
+                <div class="info-card">
+                    <h3>📋 許認可・所属団体</h3>
+                    <table class="info-table">
+                        <tr>
+                            <td class="info-label">登録番号</td>
+                            <td class="info-value">大分県知事登録旅行業第2-195号</td>
+                        </tr>
+                        <tr>
+                            <td class="info-label">組合員</td>
+                            <td class="info-value">大分県旅行業協同組合</td>
+                        </tr>
+                        <tr>
+                            <td class="info-label">正会員</td>
+                            <td class="info-value">(一社)全国旅行業協会</td>
+                        </tr>
+                        <tr>
+                            <td class="info-label">事業内容</td>
+                            <td class="info-value">旅行業、イベントツアー企画<br>日帰りバスツアー、旅行手配業務</td>
+                        </tr>
+                    </table>
+                </div>
+                <div class="info-card">
+                    <h3>🎯 専門サービス</h3>
+                    <table class="info-table">
+                        <tr>
+                            <td class="info-label">主力商品</td>
+                            <td class="info-value">イベント特化型バスツアー</td>
+                        </tr>
+                        <tr>
+                            <td class="info-label">得意分野</td>
+                            <td class="info-value">花火大会、芸術イベント<br>地域文化体験ツアー</td>
+                        </tr>
+                        <tr>
+                            <td class="info-label">サービス形態</td>
+                            <td class="info-value">少人数制・高品質サービス</td>
+                        </tr>
+                        <tr>
+                            <td class="info-label">対応エリア</td>
+                            <td class="info-value">九州全域・関西方面</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">お問い合わせ</h2>
+            <div class="contact-intro">
+                <p>特別なツアーに関するご相談、お申し込み、お見積もりなど、お気軽にお問い合わせください。</p>
+                <p>お客様のご希望に応じて、オーダーメイドの旅行プランをご提案いたします。</p>
+            </div>
+            
+            <div class="contact-methods">
+                <div class="contact-card">
+                    <div class="contact-icon">📞</div>
+                    <h3>お電話でのお問い合わせ</h3>
+                    <div class="contact-details">
+                        <p><strong>営業時間</strong><br>平日 10:00〜17:30</p>
+                        <p><strong>定休日</strong><br>土日祝日</p>
+                    </div>
+                    <p>ツアーの詳細や空き状況、料金などについて、専門スタッフが丁寧にご説明いたします。お気軽にお電話ください。</p>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">💬</div>
+                    <h3>LINE公式アカウント</h3>
+                    <div class="contact-details">
+                        <p><strong>24時間受付</strong><br>（返信は営業時間内）</p>
+                        <p><strong>便利機能</strong><br>画像・資料の共有可能</p>
+                    </div>
+                    <p>LINEなら写真やパンフレット等を共有しながら、より詳しいご相談が可能です。まずはお友達登録から。</p>
+                </div>
+            </div>
+
+            <div class="contact-note">
+                <h3>🌟 ご相談・ご予約について</h3>
+                <p>
+                    当社は大分県知事登録旅行業第2-195号の正規旅行代理店として、お客様に安心・安全な旅をご提供しております。別府市内の同名旅館や他のサービス事業者とは異なる、旅行専門の株式会社です。イベント型・日帰りツアーに特化した専門的なサービスで、少人数制による丁寧なサポートを心がけております。特別な体験をお求めの方は、まずはお気軽にご相談ください。
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>株式会社 旅助</h3>
+                    <p>〒874-0910<br>大分県別府市石垣西5丁目1-33</p>
+                    <p>営業時間：平日 10:00〜17:30<br>定休日：土日祝日</p>
+                    <p>イベント特化型ツアー・日帰りバスツアー専門</p>
+                </div>
+                <div class="footer-section">
+                    <h3>許認可・所属団体</h3>
+                    <ul>
+                        <li>大分県知事登録旅行業第2-195号</li>
+                        <li>大分県旅行業協同組合 組合員</li>
+                        <li>(一社)全国旅行業協会 正会員</li>
+                        <li>法人番号：8320001011709</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>主要サービス</h3>
+                    <ul>
+                        <li>ハウステンボス花火大会ツアー</li>
+                        <li>芸術イベント特別企画</li>
+                        <li>地域密着型観光プラン</li>
+                        <li>カスタム旅行手配</li>
+                        <li>少人数制バスツアー</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>お客様へ</h3>
+                    <ul>
+                        <li>電話・LINEでの丁寧な相談対応</li>
+                        <li>オーダーメイド企画承ります</li>
+                        <li>地域イベント情報随時更新</li>
+                        <li>安心・安全な旅行サービス</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 株式会社旅助. All rights reserved. | 大分県知事登録旅行業第2-195号</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    const headerHeight = document.querySelector('header').offsetHeight + 20;
+                    const targetPosition = target.offsetTop - headerHeight;
+                    window.scrollTo({
+                        top: targetPosition,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Header scroll effect with hide/show
+        let lastScrollTop = 0;
+        let isScrolling = false;
+
+        window.addEventListener('scroll', () => {
+            if (!isScrolling) {
+                window.requestAnimationFrame(() => {
+                    const header = document.querySelector('header');
+                    const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+                    
+                    if (scrollTop > lastScrollTop && scrollTop > 150) {
+                        // Scrolling down
+                        header.style.transform = 'translateY(-100%)';
+                        header.style.opacity = '0';
+                    } else {
+                        // Scrolling up
+                        header.style.transform = 'translateY(0)';
+                        header.style.opacity = '1';
+                    }
+                    
+                    // Add background blur effect when scrolled
+                    if (scrollTop > 50) {
+                        header.style.background = 'rgba(255, 255, 255, 0.95)';
+                        header.style.backdropFilter = 'blur(15px)';
+                    } else {
+                        header.style.background = 'rgba(255, 255, 255, 0.98)';
+                        header.style.backdropFilter = 'blur(10px)';
+                    </style>
+                    
+                    lastScrollTop = scrollTop;
+                    isScrolling = false;
+                });
+                isScrolling = true;
+            }
+        });
+
+        // Intersection Observer for fade-in animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe elements for animation
+        document.addEventListener('DOMContentLoaded', () => {
+            const animateElements = document.querySelectorAll('.tour-card, .info-card, .about-text, .contact-card');
+            
+            animateElements.forEach(el => {
+                el.style.opacity = '0';
+                el.style.transform = 'translateY(30px)';
+                el.style.transition = 'opacity 0.8s ease, transform 0.8s ease';
+                observer.observe(el);
+            });
+        });
+
+        // Parallax effect for hero and contact backgrounds
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            const hero = document.querySelector('.hero');
+            const contact = document.querySelector('.contact');
+            
+            if (hero && window.innerWidth > 768) {
+                hero.style.transform = `translateY(${scrolled * 0.5}px)`;
+            }
+            
+            if (contact && window.innerWidth > 768) {
+                const contactOffset = contact.offsetTop;
+                if (scrolled > contactOffset - window.innerHeight) {
+                    const contactScrolled = scrolled - contactOffset + window.innerHeight;
+                    contact.style.transform = `translateY(${contactScrolled * 0.3}px)`;
+                }
+            }
+        });
+
+        // Mobile menu toggle (for future enhancement)
+        const createMobileMenu = () => {
+            if (window.innerWidth <= 768) {
+                const nav = document.querySelector('.nav-menu');
+                if (nav) {
+                    nav.style.display = 'none';
+                }
+            }
+        };
+
+        window.addEventListener('resize', createMobileMenu);
+        createMobileMenu();
+    </script>
+</body>
+</html>
