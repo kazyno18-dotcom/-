@@ -1,0 +1,467 @@
+/* 🎨 Figma Component Specifications
+ * 株式会社旅助 WebサイトをFigmaで編集するための
+ * 正確なCSS仕様とデザイントークン
+ */
+
+/* ==========================================
+   DESIGN TOKENS - Figmaで使用する正確な値
+   ========================================== */
+
+:root {
+  /* Brand Colors - Figma Color Styles */
+  --color-primary-50: #e8f2ff;
+  --color-primary-100: #c2dcff;
+  --color-primary-500: #2c5aa0;  /* Main Brand */
+  --color-primary-600: #1e3d72;
+  --color-primary-700: #152954;
+  --color-primary-900: #0a1426;
+  
+  --color-secondary-50: #fef2f2;
+  --color-secondary-100: #fee2e2; 
+  --color-secondary-500: #e8443a; /* CTA Red */
+  --color-secondary-600: #d73527;
+  --color-secondary-700: #b91c1c;
+  --color-secondary-900: #7f1d1d;
+  
+  --color-accent-50: #fffbeb;
+  --color-accent-100: #fef3c7;
+  --color-accent-500: #ffa500;    /* Highlight Orange */
+  --color-accent-600: #d97706;
+  --color-accent-700: #b45309;
+  --color-accent-900: #78350f;
+  
+  --color-neutral-50: #f8f9fa;
+  --color-neutral-100: #f1f3f4;
+  --color-neutral-300: #e0e0e0;
+  --color-neutral-500: #7f8c8d;   /* Text Light */
+  --color-neutral-700: #2c3e50;   /* Text Dark */
+  --color-neutral-900: #1a252f;
+  
+  /* Typography - Figma Text Styles */
+  --font-family-primary: "Hiragino Kaku Gothic ProN", "ヒラギノ角ゴ ProN W3", "Yu Gothic", "YuGothic", "Meiryo", sans-serif;
+  --font-family-fallback: system-ui, -apple-system, sans-serif;
+  
+  --font-size-xs: 12px;
+  --font-size-sm: 14px;
+  --font-size-base: 16px;
+  --font-size-lg: 18px;
+  --font-size-xl: 20px;
+  --font-size-2xl: 24px;
+  --font-size-3xl: 30px;
+  --font-size-4xl: 36px;
+  --font-size-5xl: 48px;     /* Section Titles */
+  --font-size-6xl: 60px;     /* Hero Title */
+  --font-size-7xl: 72px;
+  
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-weight-extrabold: 800;
+  
+  --line-height-tight: 1.25;
+  --line-height-normal: 1.5;
+  --line-height-relaxed: 1.7;
+  --line-height-loose: 2;
+  
+  /* Spacing - Figma Layout Grid */
+  --spacing-0: 0px;
+  --spacing-1: 4px;
+  --spacing-2: 8px;
+  --spacing-3: 12px;
+  --spacing-4: 16px;
+  --spacing-5: 20px;
+  --spacing-6: 24px;
+  --spacing-8: 32px;
+  --spacing-10: 40px;
+  --spacing-12: 48px;
+  --spacing-16: 64px;
+  --spacing-20: 80px;
+  --spacing-24: 96px;
+  --spacing-32: 128px;
+  
+  /* Border Radius - Figma Corner Radius */
+  --radius-none: 0px;
+  --radius-sm: 4px;
+  --radius-base: 8px;
+  --radius-md: 12px;         /* Standard Cards */
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-2xl: 24px;
+  --radius-full: 9999px;     /* Pills/Buttons */
+  
+  /* Shadows - Figma Drop Shadow Effects */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-base: 0 4px 20px rgba(0, 0, 0, 0.1);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  
+  /* Layout Breakpoints - Figma Frame Sizes */
+  --breakpoint-mobile: 375px;   /* iPhone */
+  --breakpoint-tablet: 768px;   /* iPad */
+  --breakpoint-desktop: 1024px; /* Desktop */
+  --breakpoint-wide: 1400px;    /* Max Container */
+  
+  /* Animations - Figma Smart Animate */
+  --transition-fast: 0.15s ease-out;
+  --transition-normal: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 0.5s ease-in-out;
+}
+
+/* ==========================================
+   COMPONENT SPECIFICATIONS for Figma
+   ========================================== */
+
+/* Header Component */
+.figma-header {
+  /* Frame: 1400px × 140px */
+  width: 1400px;
+  height: 140px;
+  
+  /* Fill: White with opacity */
+  background: rgba(255, 255, 255, 0.95);
+  
+  /* Effect: Backdrop Blur */
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  
+  /* Effect: Drop Shadow */
+  box-shadow: var(--shadow-base);
+  
+  /* Layout: Auto Layout Horizontal */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 var(--spacing-8);
+  
+  /* Position: Fixed (Figma: Fix position when scrolling) */
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Header Alert Bar */
+.figma-header-alert {
+  /* Frame: 1400px × 50px */
+  width: 1400px;
+  height: 50px;
+  
+  /* Fill: Gradient */
+  background: linear-gradient(135deg, var(--color-secondary-500), var(--color-secondary-600));
+  
+  /* Text */
+  color: white;
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-semibold);
+  text-align: center;
+  
+  /* Layout */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Hero Component */
+.figma-hero {
+  /* Frame: 1400px × 90vh (min 800px) */
+  width: 1400px;
+  min-height: 800px; /* Figma: Set min-height constraint */
+  
+  /* Fill: Gradient Overlay */
+  background: 
+    linear-gradient(135deg, rgba(44, 90, 160, 0.9), rgba(30, 61, 114, 0.9)),
+    url('hero-background.jpg');
+  background-size: cover;
+  background-position: center;
+  
+  /* Layout: Auto Layout Vertical */
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding: var(--spacing-20);
+  
+  /* Text */
+  color: white;
+}
+
+.figma-hero-title {
+  /* Text Style: Hero Title */
+  font-size: var(--font-size-6xl);
+  font-weight: var(--font-weight-extrabold);
+  line-height: var(--line-height-tight);
+  margin-bottom: var(--spacing-6);
+  
+  /* Effect: Text Shadow */
+  text-shadow: 2px 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.figma-hero-subtitle {
+  /* Text Style: Hero Subtitle */
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-normal);
+  line-height: var(--line-height-relaxed);
+  margin-bottom: var(--spacing-8);
+  opacity: 0.95;
+}
+
+/* Tour Card Component */
+.figma-tour-card {
+  /* Frame: 400px × 600px (min-height) */
+  width: 400px;
+  min-height: 600px;
+  
+  /* Fill: White */
+  background: white;
+  
+  /* Corner: 12px radius */
+  border-radius: var(--radius-md);
+  
+  /* Effect: Drop Shadow */
+  box-shadow: var(--shadow-base);
+  
+  /* Layout: Auto Layout Vertical */
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  
+  /* Figma: Resizing constraints */
+  /* Horizontal: Left and Right */
+  /* Vertical: Top and Bottom */
+}
+
+.figma-tour-image {
+  /* Frame: 400px × 250px */
+  width: 100%;
+  height: 250px;
+  
+  /* Fill: Image */
+  background-size: cover;
+  background-position: center;
+  
+  /* Layout */
+  position: relative;
+}
+
+.figma-tour-badge {
+  /* Frame: Auto × 32px */
+  height: 32px;
+  padding: var(--spacing-2) var(--spacing-4);
+  
+  /* Fill: Secondary Color */
+  background: var(--color-secondary-500);
+  color: white;
+  
+  /* Corner: 20px radius (pill) */
+  border-radius: var(--radius-full);
+  
+  /* Text */
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+  
+  /* Position: Absolute (Figma: Position absolute in parent) */
+  position: absolute;
+  top: var(--spacing-4);
+  right: var(--spacing-4);
+}
+
+.figma-tour-content {
+  /* Frame: Fill container */
+  flex: 1;
+  padding: var(--spacing-8);
+  
+  /* Layout: Auto Layout Vertical */
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-4);
+}
+
+/* Button Components */
+.figma-button-primary {
+  /* Frame: Auto × 48px */
+  height: 48px;
+  padding: var(--spacing-4) var(--spacing-8);
+  
+  /* Fill: Secondary Color */
+  background: var(--color-secondary-500);
+  color: white;
+  
+  /* Corner: 24px radius (pill) */
+  border-radius: var(--radius-full);
+  border: none;
+  
+  /* Text */
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-bold);
+  
+  /* Effect: Drop Shadow */
+  box-shadow: 0 6px 20px rgba(232, 68, 58, 0.4);
+  
+  /* Interaction: Hover State */
+  transition: var(--transition-normal);
+  cursor: pointer;
+}
+
+.figma-button-primary:hover {
+  background: var(--color-secondary-600);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(232, 68, 58, 0.5);
+}
+
+.figma-button-secondary {
+  /* Frame: Auto × 48px */
+  height: 48px;
+  padding: var(--spacing-4) var(--spacing-8);
+  
+  /* Fill: Transparent with border */
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  
+  /* Corner: 24px radius (pill) */
+  border-radius: var(--radius-full);
+  
+  /* Text */
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-semibold);
+  
+  /* Effect: Backdrop Blur */
+  backdrop-filter: blur(10px);
+  
+  /* Interaction */
+  transition: var(--transition-normal);
+  cursor: pointer;
+}
+
+/* Contact Card Component */
+.figma-contact-card {
+  /* Frame: 400px × 350px (min-height) */
+  width: 400px;
+  min-height: 350px;
+  
+  /* Fill: Glass effect */
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  
+  /* Effect: Backdrop Blur */
+  backdrop-filter: blur(20px);
+  
+  /* Corner: 12px radius */
+  border-radius: var(--radius-md);
+  
+  /* Layout: Auto Layout Vertical */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: var(--spacing-12);
+  
+  /* Text */
+  color: white;
+}
+
+/* Credibility Card Component */
+.figma-credibility-card {
+  /* Frame: 280px × 200px */
+  width: 280px;
+  height: 200px;
+  
+  /* Fill: Light Background */
+  background: var(--color-neutral-50);
+  
+  /* Corner: 12px radius */
+  border-radius: var(--radius-md);
+  
+  /* Effect: Subtle shadow */
+  box-shadow: var(--shadow-sm);
+  
+  /* Border: Accent left border */
+  border-left: 4px solid var(--color-primary-500);
+  
+  /* Layout: Auto Layout Vertical */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: var(--spacing-8);
+}
+
+/* ==========================================
+   RESPONSIVE SPECIFICATIONS for Figma
+   ========================================== */
+
+/* Desktop Frame: 1400px */
+@media (min-width: 1024px) {
+  .figma-desktop-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 var(--spacing-5);
+  }
+  
+  .figma-desktop-grid {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: var(--spacing-6);
+  }
+}
+
+/* Tablet Frame: 768px */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .figma-tablet-container {
+    max-width: 768px;
+    margin: 0 auto;
+    padding: 0 var(--spacing-5);
+  }
+  
+  .figma-tablet-grid {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    gap: var(--spacing-5);
+  }
+}
+
+/* Mobile Frame: 375px */
+@media (max-width: 767px) {
+  .figma-mobile-container {
+    width: 100%;
+    padding: 0 var(--spacing-4);
+  }
+  
+  .figma-mobile-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--spacing-4);
+  }
+}
+
+/* ==========================================
+   FIGMA EXPORT HELPERS
+   ========================================== */
+
+/* Use these classes to maintain Figma → CSS consistency */
+.figma-auto-layout-horizontal {
+  display: flex;
+  align-items: center;
+}
+
+.figma-auto-layout-vertical {
+  display: flex;
+  flex-direction: column;
+}
+
+.figma-fill-container {
+  width: 100%;
+  height: 100%;
+}
+
+.figma-hug-contents {
+  width: fit-content;
+  height: fit-content;
+}
+
+.figma-fixed-size {
+  flex-shrink: 0;
+}
+
+/* Copy this entire file into Figma as a reference for accurate component creation */

@@ -1,0 +1,307 @@
+{
+  "designSystem": {
+    "name": "株式会社旅助 Design System",
+    "version": "1.0.0",
+    "description": "Figma対応デザインシステム - イベント特化型ツアー専門旅行代理店",
+    
+    "colors": {
+      "primary": {
+        "50": "#e8f2ff",
+        "100": "#c2dcff", 
+        "500": "#2c5aa0",
+        "600": "#1e3d72",
+        "700": "#152954",
+        "900": "#0a1426"
+      },
+      "secondary": {
+        "50": "#fef2f2",
+        "100": "#fee2e2",
+        "500": "#e8443a",
+        "600": "#d73527",
+        "700": "#b91c1c",
+        "900": "#7f1d1d"
+      },
+      "accent": {
+        "50": "#fffbeb",
+        "100": "#fef3c7",
+        "500": "#ffa500",
+        "600": "#d97706",
+        "700": "#b45309",
+        "900": "#78350f"
+      },
+      "neutral": {
+        "50": "#f8f9fa",
+        "100": "#f1f3f4",
+        "300": "#e0e0e0",
+        "500": "#7f8c8d",
+        "700": "#2c3e50",
+        "900": "#1a252f"
+      }
+    },
+    
+    "typography": {
+      "fontFamilies": {
+        "primary": "Hiragino Kaku Gothic ProN, ヒラギノ角ゴ ProN W3, Yu Gothic, YuGothic, Meiryo, sans-serif",
+        "fallback": "system-ui, -apple-system, sans-serif"
+      },
+      "fontSizes": {
+        "xs": "12px",
+        "sm": "14px", 
+        "base": "16px",
+        "lg": "18px",
+        "xl": "20px",
+        "2xl": "24px",
+        "3xl": "30px",
+        "4xl": "36px",
+        "5xl": "48px",
+        "6xl": "60px",
+        "7xl": "72px"
+      },
+      "fontWeights": {
+        "normal": 400,
+        "medium": 500,
+        "semibold": 600,
+        "bold": 700,
+        "extrabold": 800
+      },
+      "lineHeights": {
+        "tight": 1.25,
+        "normal": 1.5,
+        "relaxed": 1.7,
+        "loose": 2
+      }
+    },
+    
+    "spacing": {
+      "0": "0px",
+      "1": "4px",
+      "2": "8px", 
+      "3": "12px",
+      "4": "16px",
+      "5": "20px",
+      "6": "24px",
+      "8": "32px",
+      "10": "40px",
+      "12": "48px",
+      "16": "64px",
+      "20": "80px",
+      "24": "96px",
+      "32": "128px"
+    },
+    
+    "borderRadius": {
+      "none": "0px",
+      "sm": "4px",
+      "base": "8px",
+      "md": "12px",
+      "lg": "16px",
+      "xl": "20px",
+      "2xl": "24px",
+      "full": "9999px"
+    },
+    
+    "shadows": {
+      "sm": "0 1px 2px 0 rgba(0, 0, 0, 0.05)",
+      "base": "0 4px 20px rgba(0, 0, 0, 0.1)",
+      "md": "0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06)",
+      "lg": "0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05)",
+      "xl": "0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04)"
+    }
+  },
+  
+  "components": {
+    "Header": {
+      "name": "Navigation Header",
+      "description": "固定ヘッダーナビゲーション + ブランド識別アラート",
+      "variants": [
+        "default",
+        "scrolled",
+        "mobile"
+      ],
+      "props": {
+        "showAlert": "boolean",
+        "alertText": "string", 
+        "logoText": "string",
+        "navigationItems": "array"
+      },
+      "figmaSpecs": {
+        "width": "1400px",
+        "height": "140px",
+        "backgroundColor": "rgba(255, 255, 255, 0.95)",
+        "backdropFilter": "blur(20px)",
+        "boxShadow": "var(--shadow-base)"
+      }
+    },
+    
+    "Hero": {
+      "name": "Hero Section",
+      "description": "メインビジュアル + 価値提案 + CTA",
+      "variants": [
+        "default",
+        "with-video",
+        "minimal"
+      ],
+      "props": {
+        "title": "string",
+        "subtitle": "string",
+        "backgroundImage": "string",
+        "ctaPrimary": "string",
+        "ctaSecondary": "string"
+      },
+      "figmaSpecs": {
+        "width": "1400px",
+        "minHeight": "90vh",
+        "backgroundGradient": "linear-gradient(135deg, rgba(44, 90, 160, 0.9), rgba(30, 61, 114, 0.9))",
+        "textAlign": "left"
+      }
+    },
+    
+    "TourCard": {
+      "name": "Tour Card",
+      "description": "ツアー紹介カード",
+      "variants": [
+        "featured",
+        "standard", 
+        "compact"
+      ],
+      "props": {
+        "image": "string",
+        "badge": "string",
+        "title": "string",
+        "description": "string",
+        "features": "array"
+      },
+      "figmaSpecs": {
+        "width": "400px",
+        "minHeight": "600px",
+        "borderRadius": "var(--border-radius-md)",
+        "boxShadow": "var(--shadow-base)",
+        "backgroundColor": "var(--color-white)"
+      }
+    },
+    
+    "CredibilityCard": {
+      "name": "Credibility Card", 
+      "description": "信頼性・許認可情報カード",
+      "variants": [
+        "license",
+        "certification",
+        "membership"
+      ],
+      "props": {
+        "icon": "string",
+        "title": "string",
+        "description": "string",
+        "highlight": "boolean"
+      },
+      "figmaSpecs": {
+        "width": "280px",
+        "height": "200px",
+        "padding": "32px",
+        "borderRadius": "var(--border-radius-md)",
+        "backgroundColor": "var(--color-neutral-50)"
+      }
+    },
+    
+    "ContactCard": {
+      "name": "Contact Card",
+      "description": "お問い合わせ方法カード",
+      "variants": [
+        "phone",
+        "line",
+        "email"
+      ],
+      "props": {
+        "icon": "string",
+        "method": "string", 
+        "details": "object",
+        "description": "string"
+      },
+      "figmaSpecs": {
+        "width": "400px",
+        "minHeight": "350px",
+        "background": "rgba(255, 255, 255, 0.1)",
+        "backdropFilter": "blur(20px)",
+        "borderRadius": "var(--border-radius-md)"
+      }
+    },
+    
+    "Button": {
+      "name": "Button",
+      "description": "CTA・アクションボタン",
+      "variants": [
+        "primary",
+        "secondary", 
+        "outline",
+        "ghost"
+      ],
+      "sizes": [
+        "sm",
+        "md", 
+        "lg",
+        "xl"
+      ],
+      "props": {
+        "text": "string",
+        "icon": "string",
+        "disabled": "boolean",
+        "loading": "boolean"
+      },
+      "figmaSpecs": {
+        "primary": {
+          "backgroundColor": "var(--color-secondary-500)",
+          "color": "white",
+          "borderRadius": "25px",
+          "padding": "12px 24px"
+        },
+        "secondary": {
+          "backgroundColor": "rgba(255, 255, 255, 0.15)",
+          "color": "white",
+          "border": "2px solid rgba(255, 255, 255, 0.3)",
+          "borderRadius": "25px"
+        }
+      }
+    }
+  },
+  
+  "layouts": {
+    "Desktop": {
+      "breakpoint": "1024px+",
+      "containerMaxWidth": "1400px",
+      "gridColumns": 12,
+      "gridGap": "24px"
+    },
+    "Tablet": { 
+      "breakpoint": "768px - 1023px",
+      "containerMaxWidth": "768px",
+      "gridColumns": 8,
+      "gridGap": "20px"
+    },
+    "Mobile": {
+      "breakpoint": "< 768px", 
+      "containerMaxWidth": "100%",
+      "gridColumns": 4,
+      "gridGap": "16px"
+    }
+  },
+  
+  "animations": {
+    "transitions": {
+      "fast": "0.15s ease-out",
+      "normal": "0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+      "slow": "0.5s ease-in-out"
+    },
+    "effects": {
+      "fadeInUp": {
+        "keyframes": "0% { opacity: 0; transform: translateY(30px); } 100% { opacity: 1; transform: translateY(0); }",
+        "duration": "0.8s",
+        "easing": "ease-out"
+      },
+      "slideIn": {
+        "keyframes": "0% { transform: translateX(-100%); } 100% { transform: translateX(0); }",
+        "duration": "0.5s", 
+        "easing": "cubic-bezier(0.4, 0, 0.2, 1)"
+      }
+    }
+  }
+}
